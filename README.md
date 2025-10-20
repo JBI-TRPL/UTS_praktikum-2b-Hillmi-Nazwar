@@ -6,13 +6,13 @@
 **NIM:** 362458302070
 **Kelompok:** 4
 
-#Buat fungsi menghitung total pendapatan dari seluruh transaksi tersimpan.
+## Buat fungsi menghitung total pendapatan dari seluruh transaksi tersimpan.
 
 # Deskripsi Fitur yang Ditambahkan
-*getTotalRevenue() -> Menjumlahkan nilai di kolom totalAmountdari seluruh transaksi.
+getTotalRevenue() -> Menjumlahkan nilai di kolom totalAmountdari seluruh transaksi.
 
 # File yang dimodifikasi
-*lib/database/database_helper.dart -> menjumlahkan hasil transaksi.
+lib/database/database_helper.dart -> menjumlahkan hasil transaksi.
 
 # Screenshot
 
